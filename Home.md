@@ -1,2 +1,2 @@
-Use Full System Administration Python scripts
+# Some useful System Administration Python scripts
 
